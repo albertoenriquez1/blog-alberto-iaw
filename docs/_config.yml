@@ -17,8 +17,8 @@ title: Blog Alberto
 email: 
 description: >- # this means to ignore newlines until "baseurl:"
   Blog personal 
-baseurl: "https://albertoenriquez1.github.io" # the subpath of your site, e.g. /blog
-url: "/blog-alberto-iaw" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/blog-alberto-iaw" # the subpath of your site, e.g. /blog
+url: "https://albertoenriquez1.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: 
 github_username:  albertoenriquez1
 
