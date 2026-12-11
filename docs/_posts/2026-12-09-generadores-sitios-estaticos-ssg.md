@@ -75,4 +75,4 @@ El siguiente esquema resume las principales fases de creación y publicación de
 
 [Vídeo explicativo sobre generadores de sitios estáticos](https://www.youtube.com/watch?v=osWfEtbP_sk)
 
-[Ir al documento sobre CMS](/iaw/cms/2026/12/09/gestores-contenido-cms.html)
+[Ir al documento sobre CMS]({{ site.baseurl }}{% post_url 2026-12-09-gestores-contenido-cms %})

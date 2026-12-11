@@ -99,4 +99,4 @@ Ninguna de las dos opciones es siempre mejor. Un CMS dinámico puede ser más pr
 
 [Vídeo explicativo sobre CMS](https://www.youtube.com/watch?v=sSh5AAmItN0)
 
-[Ir al documento sobre SSG](/iaw/ssg/2026/12/09/generadores-sitios-estaticos-ssg.html)
+[Ir al documento sobre SSG]({{ site.baseurl }}{% post_url 2026-12-09-generadores-sitios-estaticos-ssg %})
